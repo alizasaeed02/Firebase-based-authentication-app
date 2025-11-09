@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "275395296369",
+    "project_id": "zuhaquiz",
+    "storage_bucket": "zuhaquiz.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:275395296369:android:4e3d874ca85343ec52efd0",
+        "android_client_info": {
+          "package_name": "com.example.zuhaquiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9WGVN6_F8Kd1ss1ee3iIVBnWesRDSTKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
